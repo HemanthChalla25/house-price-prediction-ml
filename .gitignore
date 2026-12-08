@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Large downloaded data (the dataset is fetched via scikit-learn)
+data/*.csv
+
+# Trained model binaries can be large: regenerate with `python -m src.train`
+models/*.joblib
